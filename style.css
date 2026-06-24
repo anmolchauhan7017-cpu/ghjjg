@@ -1,0 +1,35 @@
+ body{
+     background-color: rgb(149, 160, 116);
+ }
+ .head{
+     color: blue;
+ }
+ #bglime{
+     background-color: rgb(126, 194, 18);
+     font-size: 40px;
+ }
+ #bglime span{
+     color: black;
+     font-weight: bold;
+ }
+ .head > p{
+     color: rgb(146, 75, 75);
+ }
+ #para{
+     color: rgb(212, 201, 201);
+ }
+ p span{
+     color: rgb(163, 5, 137);
+     font-weight: bolder;
+ }
+ .head span{
+     color: black;
+ }
+
+
+ul span{
+     color: red ;
+     font-size: 20px;
+     text-decoration: underline;
+ 
+}
